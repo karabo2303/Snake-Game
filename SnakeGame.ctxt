@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=SnakeGame
+comment0.text=Console\ Snake\ game.\ The\ snake\ is\ a\ list\ of\ points,\ with\ the\ head\ at\ index\ 0.
+comment1.params=
+comment1.target=SnakeGame()
+comment2.params=
+comment2.target=void\ start()
+comment3.params=
+comment3.target=void\ initializeGame()
+comment4.params=
+comment4.target=void\ placeFood()
+comment5.params=p
+comment5.target=boolean\ snakeContains(java.awt.Point)
+comment6.params=
+comment6.target=void\ drawGrid()
+comment7.params=dir
+comment7.target=void\ updateDirection(char)
+comment8.params=
+comment8.target=boolean\ moveSnake()
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
